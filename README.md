@@ -1,6 +1,6 @@
-# Hi there, welcome to my Github Account! I'm Samuel 👋 
+# Hi there, welcome to my Github Account! 👋 
 
-Computer Science & Info Systems student at Georgia State University concentrating in **AI & Cybersecurity**. I focus on building secure automations, AI  integrations, and Backend Engineering tools .
+I'm Samuel. A Computer Science & Info Systems student at Georgia State University concentrating in **AI & Cybersecurity**. I focus on building secure automations, AI  integrations, and Backend Engineering tools. 
 
 ---
 
