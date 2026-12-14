@@ -1,13 +1,13 @@
-# Hi there, I'm Samuel 👋 
+# Hi there, welcome to my Github Account! I'm Samuel 👋 
 
-Computer Science & Info Systems student at Georgia State University focusing on **AI & Cybersecurity** . I focus on automations, secure AI Engineering integrations, and Backend tools .
+Computer Science & Info Systems student at Georgia State University concentrating in **AI & Cybersecurity**. I focus on building secure automations, AI  integrations, and Backend Engineering tools .
 
 ---
 
 ###  About Me
 - 🔭 **Currently Building:** CodeFlow, RideWise, BuyMe
 - 🎓 **Education:** Bachelors in Computer Information Systems (Dual Focus: Cybersecurity & AI Analytics), Minor in CS @ Georgia State University 
-- 🌱 **Currently Exploring:**  and applied machine learning ☁️
+- 🌱 **Currently Learning:**  Full Stack Development and Machine Learning Engineering
 - **Affiliations:** MLT • ColorStack • GSU Computer Science Club • NRF SA • GSU Cybersecurity Club 
 - 📫 **Connect with Me:** [LinkedIn](https://www.linkedin.com/in/samuelakproh/) • [Email](mailto:Samuel.w.akproh@gmail.com) 📬
 
