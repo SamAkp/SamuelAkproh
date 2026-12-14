@@ -5,7 +5,7 @@ Computer Science & Info Systems student at Georgia State University focusing on 
 ---
 
 ###  About Me
-- 🔭 **Currently Building:** C, API integrations, and Weather Automation Tools in Python ⚙️
+- 🔭 **Currently Building:** CodeFlow, RideWise, BuyMe
 - 🎓 **Education:** Bachelors in Computer Information Systems (Dual Focus: Cybersecurity & AI Analytics), Minor in CS @ Georgia State University 
 - 🌱 **Currently Exploring:**  and applied machine learning ☁️
 - **Affiliations:** MLT • ColorStack • GSU Computer Science Club • NRF SA • GSU Cybersecurity Club 
