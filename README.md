@@ -1,15 +1,15 @@
 # Hi there, I'm Samuel 👋 
 
-Computer Science & Info Systems student at Georgia State University focusing on **AI Analytics & Cybersecurity** . I build data-driven automations, secure workflow integrations, and full-stack Python tools .
+Computer Science & Info Systems student at Georgia State University focusing on **AI & Cybersecurity** . I build data-driven automations, secure workflow integrations, and full-stack Python tools .
 
 ---
 
 ###  About Me
-- 🔭 **Currently Building:** Autonomous Agent for Student Cognitive Overload, API integrations, and Weather Automation Tools in Python ⚙️
-- 🎓 **Education:** B.B.A. in Computer Information Systems (Dual Focus: Cybersecurity & AI Analytics), Minor in CS @ Georgia State University GO PANTHERS!!🐾
-- 🌱 **Currently Exploring:** Cloud architectures (AWS, GCP, Azure) and applied machine learning ☁️
-- **Affiliations:** CodePath Scholar • AWS GSU • GSU Cybersecurity Club
-- 📫 **Connect with Me:** [LinkedIn](https://www.linkedin.com/in/samuelakproh/) • [Email](mailto:Samakproh@gmail.com) 📬
+- 🔭 **Currently Building:** C, API integrations, and Weather Automation Tools in Python ⚙️
+- 🎓 **Education:** Bachelors in Computer Information Systems (Dual Focus: Cybersecurity & AI Analytics), Minor in CS @ Georgia State University 
+- 🌱 **Currently Exploring:**  and applied machine learning ☁️
+- **Affiliations:** MLT • ColorStack • GSU Computer Science Club • NRF SA • GSU Cybersecurity Club 
+- 📫 **Connect with Me:** [LinkedIn](https://www.linkedin.com/in/samuelakproh/) • [Email](mailto:Samuel.w.akproh@gmail.com) 📬
 
 ---
 
