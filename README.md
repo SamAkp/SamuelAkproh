@@ -5,9 +5,9 @@ Computer Science & Info Systems student at Georgia State University concentratin
 ---
 
 ###  About Me
-- 🔭 **Currently Building:** CodeFlow, RideWise, BuyMe
+- 🔭 **Projects Currently Building:** CodeFlow, RideWise, BuyMe
 - 🎓 **Education:** Bachelors in Computer Information Systems (Dual Focus: Cybersecurity & AI Analytics), Minor in CS @ Georgia State University 
-- 🌱 **Currently Learning:**  Full Stack Development and Machine Learning Engineering
+- 🌱 **Currently Learning:**  Full Stack Development, Operating Systems and Machine Learning & AI Engineering
 - **Affiliations:** MLT • ColorStack • GSU Computer Science Club • NRF SA • GSU Cybersecurity Club 
 - 📫 **Connect with Me:** [LinkedIn](https://www.linkedin.com/in/samuelakproh/) • [Email](mailto:Samuel.w.akproh@gmail.com) 📬
 
