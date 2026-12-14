@@ -1,6 +1,6 @@
 # Hi there, I'm Samuel 👋 
 
-Computer Science & Info Systems student at Georgia State University focusing on **AI & Cybersecurity** . I build data-driven automations, secure workflow integrations, and full-stack Python tools .
+Computer Science & Info Systems student at Georgia State University focusing on **AI & Cybersecurity** . I focus on automations, secure AI Engineering integrations, and Backend tools .
 
 ---
 
